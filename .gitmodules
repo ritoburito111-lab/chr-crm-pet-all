@@ -1,6 +1,6 @@
 [submodule "backend"]
 	path = backend
-	url = git@github-lab:ritoburito111-lab/chr-crm-pet.git
+	url = git@github.com:ritoburito111-lab/chr-crm-pet.git
 [submodule "frontend"]
 	path = frontend
-	url = git@github-lab:ritoburito111-lab/chr-crm-pet-front.git
+	url = git@github.com:ritoburito111-lab/chr-crm-pet-front.git
